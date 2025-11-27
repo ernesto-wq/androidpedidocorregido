@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Nombre de la aplicación -->
+    <string name="app_name">AndroidPedido</string>
+
+    <!-- Textos de Login -->
+    <string name="login_titulo">Iniciar Sesión</string>
+    <string name="email_hint">Correo electrónico</string>
+    <string name="password_hint">Contraseña</string>
+    <string name="btn_login">Ingresar</string>
+    <string name="no_tienes_cuenta">¿No tienes una cuenta? Regístrate</string>
+
+    <!-- Textos de Registro -->
+    <string name="register_titulo">Registro de Usuario</string>
+    <string name="nombre_hint">Nombre</string>
+    <string name="rol_hint">Selecciona tu rol</string>
+    <string name="btn_register">Registrar</string>
+
+    <!-- Roles de usuario -->
+    <string-array name="roles">
+        <item>ADMIN</item>
+        <item>CLIENTE</item>
+    </string-array>
+
+    <!-- Textos de Productos -->
+    <string name="productos_titulo">Gestión de Productos</string>
+    <string name="nombre_producto_hint">Nombre del producto</string>
+    <string name="precio_producto_hint">Precio</string>
+    <string name="btn_agregar_producto">Agregar Producto</string>
+    <string name="btn_editar_producto">Editar</string>
+    <string name="btn_eliminar_producto">Eliminar</string>
+
+    <!-- Textos de Pedidos -->
+    <string name="pedidos_titulo">Mis Pedidos</string>
+    <string name="btn_ver_carrito">Ver Carrito</string>
+
+    <!-- Mensajes -->
+    <string name="mensaje_error_conexion">Error de conexión. Intenta nuevamente.</string>
+    <string name="mensaje_error_credenciales">Credenciales incorrectas</string>
+    <string name="mensaje_registro_exitoso">Usuario registrado correctamente</string>
+    <string name="mensaje_producto_agregado">Producto agregado exitosamente</string>
+    <string name="mensaje_producto_error">Error al crear el producto</string>
+
+</resources>
